@@ -1,0 +1,22 @@
+.DS_Store
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+client/dist/
+dist/
+
+# Environment and local database
+.env
+server/.env
+.pgdata/
+
+# Generated report artifacts
+report-assets/
+
+# Logs
+*.log
+npm-debug.log*
